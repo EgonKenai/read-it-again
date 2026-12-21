@@ -1,0 +1,5 @@
+entry.txt
+__pycache__/
+*.jsonl
+*.tar.gz
+.env
